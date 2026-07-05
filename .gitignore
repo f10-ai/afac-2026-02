@@ -1,0 +1,8 @@
+# 忽略 jpg、png、md 文件
+*.jpg
+*.JPG
+*.jpeg
+*.JPEG
+*.png
+*.PNG
+
