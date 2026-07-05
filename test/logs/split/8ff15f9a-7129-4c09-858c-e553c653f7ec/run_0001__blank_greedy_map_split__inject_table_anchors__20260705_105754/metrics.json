@@ -1,0 +1,14 @@
+{
+  "num_tiles": 15,
+  "canvas_w": 4678,
+  "canvas_h": 3308,
+  "coverage_ratio": 0.9671914846979843,
+  "avg_tile_area": 997807.8666666667,
+  "min_tile_h": 125,
+  "max_tile_h": 1259,
+  "avg_tile_h": 691.4,
+  "min_tile_w": 1022,
+  "max_tile_w": 2056,
+  "num_table_tiles": 9,
+  "strategy": "blank_greedy_map_split"
+}

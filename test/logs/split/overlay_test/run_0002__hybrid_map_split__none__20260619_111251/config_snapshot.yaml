@@ -1,0 +1,48 @@
+experiment:
+  description: hybrid_cv 结构 + density_adaptive 切分 + sequential 合并
+  name: baseline_hybrid_density
+metrics:
+  compute_ned: true
+  compute_teds: true
+params:
+  format: {}
+  merge: {}
+  preprocess:
+    crop_margin_px: 8
+    deskew_max_deg: 2.0
+  split:
+    max_tile_h: 1600
+    max_tile_w: 1200
+    min_whitespace_gap: 24
+  structure:
+    min_area: 100
+paths:
+  data_root: data
+  log_root: test/logs
+  manifest: test/sample_manifest.yaml
+run:
+  copy_inputs: true
+  save_element_overlay: true
+  save_overlay: true
+  stage: split
+strategies:
+  format: gt_align
+  merge: sequential
+  preprocess: default
+  split: hybrid_map_split
+  structure: hybrid_model
+tricks:
+  format:
+  - drop_header_footer
+  merge: []
+  preprocess:
+  - crop_margin
+  - to_png
+  split: []
+  structure: []
+vlm:
+  api_key: F935A5503983FB19F26FA3F00A94EBF9
+  enabled: false
+  max_workers: 10
+  url: https://finixdocapi.alipay.com/api/finix_doc/call_with_file
+  user_id: finixB2002

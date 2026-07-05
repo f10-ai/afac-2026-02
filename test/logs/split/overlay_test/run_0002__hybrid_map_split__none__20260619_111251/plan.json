@@ -1,0 +1,5224 @@
+{
+  "strategy": "hybrid_map_split",
+  "canvas_size": [
+    1500,
+    92024
+  ],
+  "meta": {
+    "num_elements": 369,
+    "num_tables": 0,
+    "max_tile_w": 1200,
+    "max_tile_h": 1600,
+    "table_cell_budget": 48
+  },
+  "tiles": [
+    {
+      "tile_id": 0,
+      "bbox": [
+        0,
+        0,
+        1500,
+        1511
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_000.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_000.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            79,
+            154,
+            1403,
+            332
+          ],
+          "content": "",
+          "confidence": 0.7404153347015381,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            75,
+            361,
+            1408,
+            608
+          ],
+          "content": "",
+          "confidence": 0.8899976015090942,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            73,
+            640,
+            1403,
+            811
+          ],
+          "content": "",
+          "confidence": 0.8774509429931641,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            81,
+            860,
+            468,
+            938
+          ],
+          "content": "",
+          "confidence": 0.6805882453918457,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            103,
+            978,
+            390,
+            1051
+          ],
+          "content": "",
+          "confidence": 0.6390417218208313,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_000.md"
+      }
+    },
+    {
+      "tile_id": 1,
+      "bbox": [
+        0,
+        1511,
+        1500,
+        3037
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_001.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_001.md",
+      "elements": [
+        {
+          "kind": "header",
+          "bbox": [
+            86,
+            1740,
+            359,
+            1817
+          ],
+          "content": "",
+          "confidence": 0.5009562373161316,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            76,
+            1851,
+            1343,
+            1958
+          ],
+          "content": "",
+          "confidence": 0.6076424717903137,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            109,
+            2188,
+            400,
+            2269
+          ],
+          "content": "",
+          "confidence": 0.7627090811729431,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            80,
+            2300,
+            1411,
+            2472
+          ],
+          "content": "",
+          "confidence": 0.8056938052177429,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            82,
+            2506,
+            704,
+            2581
+          ],
+          "content": "",
+          "confidence": 0.6780148148536682,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            81,
+            2619,
+            358,
+            2698
+          ],
+          "content": "",
+          "confidence": 0.5574083924293518,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            83,
+            2734,
+            1339,
+            2899
+          ],
+          "content": "",
+          "confidence": 0.5390389561653137,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_001.md"
+      }
+    },
+    {
+      "tile_id": 2,
+      "bbox": [
+        0,
+        3037,
+        1500,
+        4637
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_002.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_002.md",
+      "elements": [
+        {
+          "kind": "header",
+          "bbox": [
+            108,
+            3180,
+            557,
+            3259
+          ],
+          "content": "",
+          "confidence": 0.71831214427948,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            80,
+            3296,
+            1409,
+            3458
+          ],
+          "content": "",
+          "confidence": 0.8508925437927246,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            82,
+            3498,
+            703,
+            3576
+          ],
+          "content": "",
+          "confidence": 0.7117382287979126,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            77,
+            3612,
+            361,
+            3689
+          ],
+          "content": "",
+          "confidence": 0.6570354104042053,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            77,
+            3723,
+            1252,
+            3807
+          ],
+          "content": "",
+          "confidence": 0.6998971104621887,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            106,
+            3855,
+            504,
+            3936
+          ],
+          "content": "",
+          "confidence": 0.7142539620399475,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            77,
+            3971,
+            1415,
+            4141
+          ],
+          "content": "",
+          "confidence": 0.8238298296928406,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            82,
+            4179,
+            702,
+            4253
+          ],
+          "content": "",
+          "confidence": 0.6355281472206116,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            77,
+            4290,
+            360,
+            4370
+          ],
+          "content": "",
+          "confidence": 0.748456597328186,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            69,
+            4405,
+            1228,
+            4497
+          ],
+          "content": "",
+          "confidence": 0.6254164576530457,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            107,
+            4535,
+            565,
+            4617
+          ],
+          "content": "",
+          "confidence": 0.7056460976600647,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_002.md"
+      }
+    },
+    {
+      "tile_id": 3,
+      "bbox": [
+        0,
+        4637,
+        1500,
+        6169
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_003.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_003.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            73,
+            4666,
+            1411,
+            4987
+          ],
+          "content": "",
+          "confidence": 0.8471835851669312,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            81,
+            5134,
+            776,
+            5216
+          ],
+          "content": "",
+          "confidence": 0.776820719242096,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            74,
+            5367,
+            1393,
+            5534
+          ],
+          "content": "",
+          "confidence": 0.8165150284767151,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            105,
+            5582,
+            711,
+            5661
+          ],
+          "content": "",
+          "confidence": 0.5299422740936279,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            74,
+            5898,
+            1390,
+            6153
+          ],
+          "content": "",
+          "confidence": 0.8246334791183472,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_003.md"
+      }
+    },
+    {
+      "tile_id": 4,
+      "bbox": [
+        0,
+        6169,
+        1500,
+        7741
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_004.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_004.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            77,
+            6178,
+            1099,
+            6262
+          ],
+          "content": "",
+          "confidence": 0.6700937151908875,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            166,
+            6300,
+            884,
+            6376
+          ],
+          "content": "",
+          "confidence": 0.6111498475074768,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            76,
+            6533,
+            777,
+            6608
+          ],
+          "content": "",
+          "confidence": 0.7207509279251099,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            106,
+            6659,
+            454,
+            6741
+          ],
+          "content": "",
+          "confidence": 0.692283034324646,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            80,
+            6777,
+            1413,
+            6934
+          ],
+          "content": "",
+          "confidence": 0.842808187007904,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            78,
+            6976,
+            1409,
+            7144
+          ],
+          "content": "",
+          "confidence": 0.8599132895469666,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            108,
+            7539,
+            505,
+            7618
+          ],
+          "content": "",
+          "confidence": 0.6858683824539185,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_004.md"
+      }
+    },
+    {
+      "tile_id": 5,
+      "bbox": [
+        0,
+        7741,
+        1500,
+        9254
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_005.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_005.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            79,
+            7851,
+            1409,
+            8017
+          ],
+          "content": "",
+          "confidence": 0.8266991376876831,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            77,
+            8168,
+            1373,
+            8338
+          ],
+          "content": "",
+          "confidence": 0.8233364820480347,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            127,
+            8385,
+            497,
+            8464
+          ],
+          "content": "",
+          "confidence": 0.6960402727127075,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            81,
+            8501,
+            1411,
+            8836
+          ],
+          "content": "",
+          "confidence": 0.9273675680160522,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            104,
+            8886,
+            524,
+            8962
+          ],
+          "content": "",
+          "confidence": 0.6417627930641174,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_005.md"
+      }
+    },
+    {
+      "tile_id": 6,
+      "bbox": [
+        0,
+        9254,
+        1500,
+        10775
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_006.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_006.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            79,
+            9367,
+            1412,
+            9537
+          ],
+          "content": "",
+          "confidence": 0.703846275806427,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            77,
+            9565,
+            1374,
+            9734
+          ],
+          "content": "",
+          "confidence": 0.7665587663650513,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            96,
+            9781,
+            517,
+            9861
+          ],
+          "content": "",
+          "confidence": 0.6869158148765564,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            78,
+            9895,
+            1408,
+            10314
+          ],
+          "content": "",
+          "confidence": 0.8905942440032959,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            80,
+            10581,
+            1375,
+            10747
+          ],
+          "content": "",
+          "confidence": 0.845641553401947,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_006.md"
+      }
+    },
+    {
+      "tile_id": 7,
+      "bbox": [
+        0,
+        10775,
+        1500,
+        12363
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_007.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_007.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            81,
+            10909,
+            1406,
+            11240
+          ],
+          "content": "",
+          "confidence": 0.9237087965011597,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            77,
+            11478,
+            1389,
+            11642
+          ],
+          "content": "",
+          "confidence": 0.8684809803962708,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            108,
+            11694,
+            579,
+            11772
+          ],
+          "content": "",
+          "confidence": 0.7212048768997192,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            77,
+            11820,
+            1402,
+            12138
+          ],
+          "content": "",
+          "confidence": 0.9209249019622803,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            77,
+            12175,
+            1391,
+            12345
+          ],
+          "content": "",
+          "confidence": 0.7704707384109497,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_007.md"
+      }
+    },
+    {
+      "tile_id": 8,
+      "bbox": [
+        0,
+        12363,
+        1500,
+        13908
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_008.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_008.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            77,
+            12375,
+            1390,
+            12541
+          ],
+          "content": "",
+          "confidence": 0.7930728197097778,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            77,
+            12571,
+            1392,
+            12743
+          ],
+          "content": "",
+          "confidence": 0.859368085861206,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            104,
+            12792,
+            629,
+            12872
+          ],
+          "content": "",
+          "confidence": 0.5562488436698914,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            76,
+            12914,
+            1408,
+            13323
+          ],
+          "content": "",
+          "confidence": 0.8849716782569885,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            82,
+            13557,
+            697,
+            13638
+          ],
+          "content": "",
+          "confidence": 0.621887743473053,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            109,
+            13807,
+            628,
+            13885
+          ],
+          "content": "",
+          "confidence": 0.6243796944618225,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_008.md"
+      }
+    },
+    {
+      "tile_id": 9,
+      "bbox": [
+        0,
+        13908,
+        1500,
+        15469
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_009.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_009.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            80,
+            13919,
+            1406,
+            14087
+          ],
+          "content": "",
+          "confidence": 0.7690948247909546,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            79,
+            14118,
+            1358,
+            14293
+          ],
+          "content": "",
+          "confidence": 0.7176663875579834,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            73,
+            14319,
+            1391,
+            14484
+          ],
+          "content": "",
+          "confidence": 0.6210764646530151,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            76,
+            14520,
+            1383,
+            14687
+          ],
+          "content": "",
+          "confidence": 0.8562565445899963,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            77,
+            14847,
+            1404,
+            15010
+          ],
+          "content": "",
+          "confidence": 0.8664848208427429,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            77,
+            15048,
+            1381,
+            15216
+          ],
+          "content": "",
+          "confidence": 0.8572638630867004,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            79,
+            15247,
+            1316,
+            15337
+          ],
+          "content": "",
+          "confidence": 0.6741434335708618,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            86,
+            15365,
+            1197,
+            15448
+          ],
+          "content": "",
+          "confidence": 0.627204418182373,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_009.md"
+      }
+    },
+    {
+      "tile_id": 10,
+      "bbox": [
+        0,
+        15469,
+        1500,
+        17018
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_010.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_010.md",
+      "elements": [
+        {
+          "kind": "header",
+          "bbox": [
+            109,
+            15695,
+            468,
+            15777
+          ],
+          "content": "",
+          "confidence": 0.8539060354232788,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            80,
+            15811,
+            1408,
+            16322
+          ],
+          "content": "",
+          "confidence": 0.8868697881698608,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            99,
+            16565,
+            888,
+            16644
+          ],
+          "content": "",
+          "confidence": 0.6726122498512268,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_010.md"
+      }
+    },
+    {
+      "tile_id": 11,
+      "bbox": [
+        0,
+        17018,
+        1500,
+        18546
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_011.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_011.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            78,
+            17137,
+            1411,
+            17379
+          ],
+          "content": "",
+          "confidence": 0.7958564758300781,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            80,
+            17863,
+            1411,
+            18199
+          ],
+          "content": "",
+          "confidence": 0.9233360886573792,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            71,
+            18232,
+            1388,
+            18398
+          ],
+          "content": "",
+          "confidence": 0.719288170337677,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            112,
+            18446,
+            534,
+            18524
+          ],
+          "content": "",
+          "confidence": 0.6609498858451843,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_011.md"
+      }
+    },
+    {
+      "tile_id": 12,
+      "bbox": [
+        0,
+        18546,
+        1500,
+        20054
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_012.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_012.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            74,
+            18556,
+            1398,
+            18890
+          ],
+          "content": "",
+          "confidence": 0.8916531205177307,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            89,
+            18927,
+            704,
+            19005
+          ],
+          "content": "",
+          "confidence": 0.7218977212905884,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            79,
+            19041,
+            346,
+            19123
+          ],
+          "content": "",
+          "confidence": 0.5483686327934265,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            78,
+            19042,
+            345,
+            19123
+          ],
+          "content": "",
+          "confidence": 0.5311656594276428,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            80,
+            19159,
+            785,
+            19236
+          ],
+          "content": "",
+          "confidence": 0.6272860169410706,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            81,
+            19272,
+            1326,
+            19356
+          ],
+          "content": "",
+          "confidence": 0.5817450284957886,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            80,
+            19638,
+            433,
+            19715
+          ],
+          "content": "",
+          "confidence": 0.671631395816803,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            71,
+            19752,
+            1358,
+            19898
+          ],
+          "content": "",
+          "confidence": 0.679287850856781,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            102,
+            19955,
+            599,
+            20030
+          ],
+          "content": "",
+          "confidence": 0.7505226135253906,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_012.md"
+      }
+    },
+    {
+      "tile_id": 13,
+      "bbox": [
+        0,
+        20054,
+        1500,
+        21571
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_013.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_013.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            79,
+            20063,
+            1410,
+            20314
+          ],
+          "content": "",
+          "confidence": 0.8911581635475159,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            84,
+            20351,
+            601,
+            20430
+          ],
+          "content": "",
+          "confidence": 0.6050464510917664,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            83,
+            20464,
+            856,
+            20548
+          ],
+          "content": "",
+          "confidence": 0.5224354267120361,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            103,
+            20713,
+            656,
+            20796
+          ],
+          "content": "",
+          "confidence": 0.7037695050239563,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            76,
+            20825,
+            1410,
+            21073
+          ],
+          "content": "",
+          "confidence": 0.9070056676864624,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            316,
+            21346,
+            1034,
+            21423
+          ],
+          "content": "",
+          "confidence": 0.5468862056732178,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            116,
+            21461,
+            834,
+            21540
+          ],
+          "content": "",
+          "confidence": 0.5549704432487488,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_013.md"
+      }
+    },
+    {
+      "tile_id": 14,
+      "bbox": [
+        0,
+        21571,
+        1500,
+        23171
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_014.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_014.md",
+      "elements": [
+        {
+          "kind": "header",
+          "bbox": [
+            117,
+            21591,
+            835,
+            21669
+          ],
+          "content": "",
+          "confidence": 0.6575363874435425,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            77,
+            21706,
+            1411,
+            21954
+          ],
+          "content": "",
+          "confidence": 0.889929473400116,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            108,
+            22006,
+            658,
+            22085
+          ],
+          "content": "",
+          "confidence": 0.7888546586036682,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            80,
+            22124,
+            1404,
+            22456
+          ],
+          "content": "",
+          "confidence": 0.9115870594978333,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            104,
+            22503,
+            608,
+            22581
+          ],
+          "content": "",
+          "confidence": 0.6824350953102112,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            81,
+            22618,
+            1410,
+            23033
+          ],
+          "content": "",
+          "confidence": 0.9218114614486694,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_014.md"
+      }
+    },
+    {
+      "tile_id": 15,
+      "bbox": [
+        0,
+        23171,
+        1500,
+        24747
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_015.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_015.md",
+      "elements": [
+        {
+          "kind": "header",
+          "bbox": [
+            81,
+            23328,
+            529,
+            23410
+          ],
+          "content": "",
+          "confidence": 0.6601568460464478,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            76,
+            23456,
+            1408,
+            23705
+          ],
+          "content": "",
+          "confidence": 0.900194525718689,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            78,
+            23873,
+            1408,
+            24118
+          ],
+          "content": "",
+          "confidence": 0.755465030670166,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            80,
+            24350,
+            1318,
+            24513
+          ],
+          "content": "",
+          "confidence": 0.658562421798706,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            78,
+            24555,
+            1407,
+            24719
+          ],
+          "content": "",
+          "confidence": 0.8432851433753967,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_015.md"
+      }
+    },
+    {
+      "tile_id": 16,
+      "bbox": [
+        0,
+        24747,
+        1500,
+        26315
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_016.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_016.md",
+      "elements": [
+        {
+          "kind": "header",
+          "bbox": [
+            127,
+            24770,
+            498,
+            24848
+          ],
+          "content": "",
+          "confidence": 0.5089608430862427,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            277,
+            24770,
+            648,
+            24848
+          ],
+          "content": "",
+          "confidence": 0.513752818107605,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            80,
+            24878,
+            1250,
+            24961
+          ],
+          "content": "",
+          "confidence": 0.6308709979057312,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            82,
+            24964,
+            1401,
+            25200
+          ],
+          "content": "",
+          "confidence": 0.6786614060401917,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            102,
+            25265,
+            711,
+            25346
+          ],
+          "content": "",
+          "confidence": 0.6514171361923218,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            81,
+            25380,
+            1408,
+            25614
+          ],
+          "content": "",
+          "confidence": 0.7364794611930847,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            84,
+            25781,
+            890,
+            25861
+          ],
+          "content": "",
+          "confidence": 0.6716091632843018,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            71,
+            25892,
+            1313,
+            26068
+          ],
+          "content": "",
+          "confidence": 0.7084715962409973,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_016.md"
+      }
+    },
+    {
+      "tile_id": 17,
+      "bbox": [
+        0,
+        26315,
+        1500,
+        27820
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_017.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_017.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            85,
+            26422,
+            922,
+            26508
+          ],
+          "content": "",
+          "confidence": 0.6435545682907104,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            102,
+            26545,
+            471,
+            26621
+          ],
+          "content": "",
+          "confidence": 0.6057253479957581,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            81,
+            26659,
+            601,
+            26736
+          ],
+          "content": "",
+          "confidence": 0.677577793598175,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            74,
+            26770,
+            1382,
+            26942
+          ],
+          "content": "",
+          "confidence": 0.7873603105545044,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            73,
+            26976,
+            1393,
+            27224
+          ],
+          "content": "",
+          "confidence": 0.8757779002189636,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            80,
+            27458,
+            1392,
+            27789
+          ],
+          "content": "",
+          "confidence": 0.8938467502593994,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_017.md"
+      }
+    },
+    {
+      "tile_id": 18,
+      "bbox": [
+        0,
+        27820,
+        1500,
+        29391
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_018.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_018.md",
+      "elements": [
+        {
+          "kind": "header",
+          "bbox": [
+            127,
+            27843,
+            498,
+            27919
+          ],
+          "content": "",
+          "confidence": 0.5064879059791565,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            277,
+            27843,
+            648,
+            27918
+          ],
+          "content": "",
+          "confidence": 0.5047026872634888,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            80,
+            27957,
+            1411,
+            28374
+          ],
+          "content": "",
+          "confidence": 0.9169306755065918,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            108,
+            28423,
+            656,
+            28501
+          ],
+          "content": "",
+          "confidence": 0.7381852269172668,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            82,
+            28536,
+            1410,
+            28787
+          ],
+          "content": "",
+          "confidence": 0.916699230670929,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            99,
+            28835,
+            711,
+            28919
+          ],
+          "content": "",
+          "confidence": 0.7000316977500916,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            79,
+            28949,
+            1409,
+            29372
+          ],
+          "content": "",
+          "confidence": 0.9275052547454834,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_018.md"
+      }
+    },
+    {
+      "tile_id": 19,
+      "bbox": [
+        0,
+        29391,
+        1500,
+        30971
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_019.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_019.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            81,
+            29402,
+            1405,
+            29725
+          ],
+          "content": "",
+          "confidence": 0.8644761443138123,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            79,
+            29902,
+            1406,
+            30181
+          ],
+          "content": "",
+          "confidence": 0.900001585483551,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            78,
+            30471,
+            1408,
+            30717
+          ],
+          "content": "",
+          "confidence": 0.9136802554130554,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            104,
+            30769,
+            922,
+            30851
+          ],
+          "content": "",
+          "confidence": 0.6896049380302429,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_019.md"
+      }
+    },
+    {
+      "tile_id": 20,
+      "bbox": [
+        0,
+        30971,
+        1500,
+        32499
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_020.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_020.md",
+      "elements": [
+        {
+          "kind": "header",
+          "bbox": [
+            127,
+            31270,
+            498,
+            31344
+          ],
+          "content": "",
+          "confidence": 0.5663990378379822,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            78,
+            31383,
+            1408,
+            31798
+          ],
+          "content": "",
+          "confidence": 0.928740382194519,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            108,
+            31851,
+            619,
+            31929
+          ],
+          "content": "",
+          "confidence": 0.7399649620056152,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            74,
+            31964,
+            1404,
+            32132
+          ],
+          "content": "",
+          "confidence": 0.8014317750930786,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            85,
+            32164,
+            704,
+            32242
+          ],
+          "content": "",
+          "confidence": 0.6152130365371704,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            127,
+            32281,
+            498,
+            32359
+          ],
+          "content": "",
+          "confidence": 0.504921555519104,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            116,
+            32396,
+            835,
+            32477
+          ],
+          "content": "",
+          "confidence": 0.669945478439331,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_020.md"
+      }
+    },
+    {
+      "tile_id": 21,
+      "bbox": [
+        0,
+        32499,
+        1500,
+        34087
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_021.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_021.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            78,
+            32514,
+            577,
+            32592
+          ],
+          "content": "",
+          "confidence": 0.7374409437179565,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            93,
+            33075,
+            700,
+            33153
+          ],
+          "content": "",
+          "confidence": 0.746077835559845,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            79,
+            33192,
+            514,
+            33271
+          ],
+          "content": "",
+          "confidence": 0.6731551289558411,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            108,
+            33556,
+            631,
+            33632
+          ],
+          "content": "",
+          "confidence": 0.5275638699531555,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            67,
+            33664,
+            1406,
+            33835
+          ],
+          "content": "",
+          "confidence": 0.715298593044281,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            92,
+            33869,
+            702,
+            33948
+          ],
+          "content": "",
+          "confidence": 0.70164555311203,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_021.md"
+      }
+    },
+    {
+      "tile_id": 22,
+      "bbox": [
+        0,
+        34087,
+        1500,
+        35643
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_022.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_022.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            80,
+            34102,
+            895,
+            34179
+          ],
+          "content": "",
+          "confidence": 0.7091040015220642,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            76,
+            34214,
+            1044,
+            34300
+          ],
+          "content": "",
+          "confidence": 0.5891259908676147,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            102,
+            34351,
+            733,
+            34427
+          ],
+          "content": "",
+          "confidence": 0.6020773649215698,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            81,
+            34662,
+            726,
+            34741
+          ],
+          "content": "",
+          "confidence": 0.6754816770553589,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            78,
+            34979,
+            1015,
+            35059
+          ],
+          "content": "",
+          "confidence": 0.6945253610610962,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            114,
+            35111,
+            623,
+            35194
+          ],
+          "content": "",
+          "confidence": 0.6912673711776733,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            80,
+            35222,
+            1405,
+            35395
+          ],
+          "content": "",
+          "confidence": 0.8397113084793091,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            83,
+            35537,
+            776,
+            35618
+          ],
+          "content": "",
+          "confidence": 0.6486552357673645,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_022.md"
+      }
+    },
+    {
+      "tile_id": 23,
+      "bbox": [
+        0,
+        35643,
+        1500,
+        37185
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_023.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_023.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            76,
+            35651,
+            887,
+            35737
+          ],
+          "content": "",
+          "confidence": 0.6466089487075806,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            77,
+            35773,
+            1048,
+            35857
+          ],
+          "content": "",
+          "confidence": 0.5156856179237366,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            77,
+            36018,
+            1403,
+            36269
+          ],
+          "content": "",
+          "confidence": 0.8919928669929504,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            127,
+            36319,
+            498,
+            36395
+          ],
+          "content": "",
+          "confidence": 0.5037406086921692,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            80,
+            36434,
+            1405,
+            36852
+          ],
+          "content": "",
+          "confidence": 0.9232844710350037,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            101,
+            36898,
+            681,
+            36977
+          ],
+          "content": "",
+          "confidence": 0.685133695602417,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_023.md"
+      }
+    },
+    {
+      "tile_id": 24,
+      "bbox": [
+        0,
+        37185,
+        1500,
+        38784
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_024.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_024.md",
+      "elements": [
+        {
+          "kind": "header",
+          "bbox": [
+            108,
+            37311,
+            726,
+            37394
+          ],
+          "content": "",
+          "confidence": 0.7382676601409912,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            80,
+            37428,
+            1409,
+            37674
+          ],
+          "content": "",
+          "confidence": 0.8863350749015808,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            73,
+            37712,
+            1379,
+            37876
+          ],
+          "content": "",
+          "confidence": 0.8558379411697388,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            78,
+            37912,
+            1388,
+            38163
+          ],
+          "content": "",
+          "confidence": 0.8985518217086792,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            80,
+            38194,
+            1390,
+            38444
+          ],
+          "content": "",
+          "confidence": 0.9106658101081848,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_024.md"
+      }
+    },
+    {
+      "tile_id": 25,
+      "bbox": [
+        0,
+        38784,
+        1500,
+        40335
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_025.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_025.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            75,
+            38893,
+            1394,
+            39141
+          ],
+          "content": "",
+          "confidence": 0.8758828639984131,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            97,
+            39204,
+            527,
+            39287
+          ],
+          "content": "",
+          "confidence": 0.7635666728019714,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            81,
+            39333,
+            1408,
+            39578
+          ],
+          "content": "",
+          "confidence": 0.9012022614479065,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            106,
+            39632,
+            649,
+            39708
+          ],
+          "content": "",
+          "confidence": 0.7360363006591797,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            78,
+            39744,
+            1404,
+            40073
+          ],
+          "content": "",
+          "confidence": 0.8844815492630005,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            75,
+            40084,
+            1394,
+            40325
+          ],
+          "content": "",
+          "confidence": 0.8937904834747314,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_025.md"
+      }
+    },
+    {
+      "tile_id": 26,
+      "bbox": [
+        0,
+        40335,
+        1500,
+        41850
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_026.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_026.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            81,
+            40728,
+            989,
+            40815
+          ],
+          "content": "",
+          "confidence": 0.5740925669670105,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            73,
+            40845,
+            1383,
+            41021
+          ],
+          "content": "",
+          "confidence": 0.7300678491592407,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            78,
+            41048,
+            1379,
+            41245
+          ],
+          "content": "",
+          "confidence": 0.5002886652946472,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_026.md"
+      }
+    },
+    {
+      "tile_id": 27,
+      "bbox": [
+        0,
+        41850,
+        1500,
+        43433
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_027.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_027.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            76,
+            41876,
+            1403,
+            42242
+          ],
+          "content": "",
+          "confidence": 0.8410634398460388,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            105,
+            42294,
+            662,
+            42376
+          ],
+          "content": "",
+          "confidence": 0.7269003987312317,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            79,
+            42407,
+            1409,
+            42659
+          ],
+          "content": "",
+          "confidence": 0.8637266755104065,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            81,
+            42695,
+            1381,
+            42940
+          ],
+          "content": "",
+          "confidence": 0.8326674103736877,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            79,
+            42975,
+            1406,
+            43311
+          ],
+          "content": "",
+          "confidence": 0.8729395866394043,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_027.md"
+      }
+    },
+    {
+      "tile_id": 28,
+      "bbox": [
+        0,
+        43433,
+        1500,
+        44999
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_028.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_028.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            76,
+            43545,
+            1403,
+            43713
+          ],
+          "content": "",
+          "confidence": 0.7478234171867371,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            73,
+            43751,
+            1409,
+            44079
+          ],
+          "content": "",
+          "confidence": 0.8982321619987488,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            106,
+            44131,
+            659,
+            44212
+          ],
+          "content": "",
+          "confidence": 0.7097782492637634,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            78,
+            44238,
+            1410,
+            44651
+          ],
+          "content": "",
+          "confidence": 0.921046793460846,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            116,
+            44694,
+            834,
+            44776
+          ],
+          "content": "",
+          "confidence": 0.5828563570976257,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            76,
+            44808,
+            1386,
+            44977
+          ],
+          "content": "",
+          "confidence": 0.7915578484535217,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_028.md"
+      }
+    },
+    {
+      "tile_id": 29,
+      "bbox": [
+        0,
+        44999,
+        1500,
+        46527
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_029.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_029.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            77,
+            45009,
+            1385,
+            45259
+          ],
+          "content": "",
+          "confidence": 0.9104700088500977,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            107,
+            45312,
+            400,
+            45389
+          ],
+          "content": "",
+          "confidence": 0.7651305198669434,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            72,
+            45421,
+            1404,
+            45593
+          ],
+          "content": "",
+          "confidence": 0.7821636199951172,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            72,
+            45622,
+            1404,
+            46117
+          ],
+          "content": "",
+          "confidence": 0.7263196706771851,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            109,
+            46160,
+            453,
+            46234
+          ],
+          "content": "",
+          "confidence": 0.7420645356178284,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_029.md"
+      }
+    },
+    {
+      "tile_id": 30,
+      "bbox": [
+        0,
+        46527,
+        1500,
+        48125
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_030.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_030.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            78,
+            46722,
+            1410,
+            46890
+          ],
+          "content": "",
+          "confidence": 0.8545227646827698,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            116,
+            46938,
+            820,
+            47019
+          ],
+          "content": "",
+          "confidence": 0.74482262134552,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            75,
+            47340,
+            1401,
+            47505
+          ],
+          "content": "",
+          "confidence": 0.7580358982086182,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            77,
+            47537,
+            1408,
+            47788
+          ],
+          "content": "",
+          "confidence": 0.8879201412200928,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            73,
+            47822,
+            1372,
+            47986
+          ],
+          "content": "",
+          "confidence": 0.8516919612884521,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_030.md"
+      }
+    },
+    {
+      "tile_id": 31,
+      "bbox": [
+        0,
+        48125,
+        1500,
+        49725
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_031.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_031.md",
+      "elements": [
+        {
+          "kind": "header",
+          "bbox": [
+            116,
+            48438,
+            834,
+            48516
+          ],
+          "content": "",
+          "confidence": 0.6788589358329773,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            77,
+            48548,
+            1384,
+            48715
+          ],
+          "content": "",
+          "confidence": 0.8510605096817017,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            79,
+            48756,
+            448,
+            48830
+          ],
+          "content": "",
+          "confidence": 0.6141039133071899,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            80,
+            48869,
+            319,
+            48947
+          ],
+          "content": "",
+          "confidence": 0.586405336856842,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            81,
+            48985,
+            421,
+            49062
+          ],
+          "content": "",
+          "confidence": 0.6224415302276611,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            74,
+            49331,
+            1396,
+            49582
+          ],
+          "content": "",
+          "confidence": 0.8626005053520203,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_031.md"
+      }
+    },
+    {
+      "tile_id": 32,
+      "bbox": [
+        0,
+        49725,
+        1500,
+        51267
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_032.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_032.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            77,
+            49745,
+            1403,
+            49984
+          ],
+          "content": "",
+          "confidence": 0.7688266038894653,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            76,
+            50026,
+            1400,
+            50199
+          ],
+          "content": "",
+          "confidence": 0.7991534471511841,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            77,
+            50237,
+            1402,
+            50682
+          ],
+          "content": "",
+          "confidence": 0.8036463260650635,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_032.md"
+      }
+    },
+    {
+      "tile_id": 33,
+      "bbox": [
+        0,
+        51267,
+        1500,
+        52848
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_033.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_033.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            74,
+            51468,
+            1403,
+            51708
+          ],
+          "content": "",
+          "confidence": 0.7999889254570007,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            117,
+            51766,
+            833,
+            51842
+          ],
+          "content": "",
+          "confidence": 0.7477650046348572,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            78,
+            51879,
+            1398,
+            52298
+          ],
+          "content": "",
+          "confidence": 0.9323060512542725,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            76,
+            52328,
+            1381,
+            52504
+          ],
+          "content": "",
+          "confidence": 0.772715151309967,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            78,
+            52529,
+            1387,
+            52697
+          ],
+          "content": "",
+          "confidence": 0.8584288954734802,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            107,
+            52746,
+            777,
+            52824
+          ],
+          "content": "",
+          "confidence": 0.7340980768203735,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_033.md"
+      }
+    },
+    {
+      "tile_id": 34,
+      "bbox": [
+        0,
+        52848,
+        1500,
+        54363
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_034.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_034.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            75,
+            52860,
+            1406,
+            53359
+          ],
+          "content": "",
+          "confidence": 0.9330816864967346,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            101,
+            53411,
+            626,
+            53491
+          ],
+          "content": "",
+          "confidence": 0.6958208680152893,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            76,
+            53524,
+            1408,
+            54112
+          ],
+          "content": "",
+          "confidence": 0.9392711520195007,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            110,
+            54164,
+            474,
+            54238
+          ],
+          "content": "",
+          "confidence": 0.690930187702179,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_034.md"
+      }
+    },
+    {
+      "tile_id": 35,
+      "bbox": [
+        0,
+        54363,
+        1500,
+        55919
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_035.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_035.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            103,
+            54489,
+            943,
+            54571
+          ],
+          "content": "",
+          "confidence": 0.6138993501663208,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            103,
+            54489,
+            938,
+            54571
+          ],
+          "content": "",
+          "confidence": 0.5020904541015625,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            166,
+            54721,
+            884,
+            54805
+          ],
+          "content": "",
+          "confidence": 0.6426949501037598,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            166,
+            54839,
+            884,
+            54920
+          ],
+          "content": "",
+          "confidence": 0.6361444592475891,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            78,
+            55070,
+            1195,
+            55155
+          ],
+          "content": "",
+          "confidence": 0.7079896926879883,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            77,
+            55182,
+            491,
+            55268
+          ],
+          "content": "",
+          "confidence": 0.6144885420799255,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            80,
+            55299,
+            604,
+            55381
+          ],
+          "content": "",
+          "confidence": 0.5345249176025391,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            109,
+            55548,
+            680,
+            55629
+          ],
+          "content": "",
+          "confidence": 0.5476462244987488,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_035.md"
+      }
+    },
+    {
+      "tile_id": 36,
+      "bbox": [
+        0,
+        55919,
+        1500,
+        57424
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_036.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_036.md",
+      "elements": [
+        {
+          "kind": "header",
+          "bbox": [
+            104,
+            56212,
+            680,
+            56296
+          ],
+          "content": "",
+          "confidence": 0.709669828414917,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            79,
+            56330,
+            1412,
+            56662
+          ],
+          "content": "",
+          "confidence": 0.892677366733551,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            80,
+            56697,
+            1409,
+            56863
+          ],
+          "content": "",
+          "confidence": 0.8625004291534424,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            127,
+            56914,
+            498,
+            56990
+          ],
+          "content": "",
+          "confidence": 0.6458665132522583,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            80,
+            57025,
+            1411,
+            57278
+          ],
+          "content": "",
+          "confidence": 0.9125034213066101,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            78,
+            57310,
+            1216,
+            57389
+          ],
+          "content": "",
+          "confidence": 0.7200767993927002,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_036.md"
+      }
+    },
+    {
+      "tile_id": 37,
+      "bbox": [
+        0,
+        57424,
+        1500,
+        58925
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_037.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_037.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            77,
+            57562,
+            1405,
+            58146
+          ],
+          "content": "",
+          "confidence": 0.9493001103401184,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            106,
+            58193,
+            577,
+            58274
+          ],
+          "content": "",
+          "confidence": 0.7457905411720276,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            77,
+            58307,
+            1371,
+            58478
+          ],
+          "content": "",
+          "confidence": 0.8363696336746216,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            80,
+            58510,
+            749,
+            58591
+          ],
+          "content": "",
+          "confidence": 0.5218173861503601,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_037.md"
+      }
+    },
+    {
+      "tile_id": 38,
+      "bbox": [
+        0,
+        58925,
+        1500,
+        60499
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_038.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_038.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            78,
+            59237,
+            1390,
+            59406
+          ],
+          "content": "",
+          "confidence": 0.8043661117553711,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            127,
+            59655,
+            498,
+            59732
+          ],
+          "content": "",
+          "confidence": 0.6593906283378601,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            77,
+            59768,
+            1407,
+            60106
+          ],
+          "content": "",
+          "confidence": 0.9149057865142822,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            80,
+            60139,
+            1401,
+            60467
+          ],
+          "content": "",
+          "confidence": 0.9013348817825317,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_038.md"
+      }
+    },
+    {
+      "tile_id": 39,
+      "bbox": [
+        0,
+        60499,
+        1500,
+        62035
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_039.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_039.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            82,
+            60552,
+            1297,
+            60713
+          ],
+          "content": "",
+          "confidence": 0.5041775107383728,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            80,
+            60723,
+            1402,
+            60974
+          ],
+          "content": "",
+          "confidence": 0.73969566822052,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            81,
+            61120,
+            424,
+            61195
+          ],
+          "content": "",
+          "confidence": 0.5954616069793701,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            74,
+            61349,
+            1409,
+            61684
+          ],
+          "content": "",
+          "confidence": 0.801399827003479,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            110,
+            61735,
+            588,
+            61812
+          ],
+          "content": "",
+          "confidence": 0.7418006658554077,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            72,
+            61837,
+            1400,
+            62018
+          ],
+          "content": "",
+          "confidence": 0.7707079648971558,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_039.md"
+      }
+    },
+    {
+      "tile_id": 40,
+      "bbox": [
+        0,
+        62035,
+        1500,
+        63565
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_040.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_040.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            77,
+            62156,
+            1400,
+            62416
+          ],
+          "content": "",
+          "confidence": 0.8062005043029785,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            81,
+            62582,
+            1406,
+            62741
+          ],
+          "content": "",
+          "confidence": 0.8342995643615723,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            74,
+            62774,
+            1400,
+            62942
+          ],
+          "content": "",
+          "confidence": 0.786408543586731,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            75,
+            63261,
+            1390,
+            63436
+          ],
+          "content": "",
+          "confidence": 0.7694772481918335,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            80,
+            63460,
+            704,
+            63538
+          ],
+          "content": "",
+          "confidence": 0.6544285416603088,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_040.md"
+      }
+    },
+    {
+      "tile_id": 41,
+      "bbox": [
+        0,
+        63565,
+        1500,
+        65109
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_041.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_041.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            152,
+            63696,
+            523,
+            63772
+          ],
+          "content": "",
+          "confidence": 0.5074106454849243,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            81,
+            63812,
+            542,
+            63889
+          ],
+          "content": "",
+          "confidence": 0.6184520125389099,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            107,
+            63943,
+            697,
+            64020
+          ],
+          "content": "",
+          "confidence": 0.7039567232131958,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            115,
+            64057,
+            835,
+            64304
+          ],
+          "content": "",
+          "confidence": 0.5578720569610596,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            165,
+            64355,
+            884,
+            64434
+          ],
+          "content": "",
+          "confidence": 0.6089081168174744,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            78,
+            64472,
+            1411,
+            64890
+          ],
+          "content": "",
+          "confidence": 0.9401657581329346,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            81,
+            64926,
+            1406,
+            65091
+          ],
+          "content": "",
+          "confidence": 0.7758590579032898,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_041.md"
+      }
+    },
+    {
+      "tile_id": 42,
+      "bbox": [
+        0,
+        65109,
+        1500,
+        66653
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_042.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_042.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            76,
+            65118,
+            1410,
+            65354
+          ],
+          "content": "",
+          "confidence": 0.8404039740562439,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            112,
+            65421,
+            584,
+            65502
+          ],
+          "content": "",
+          "confidence": 0.6686888337135315,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            74,
+            65532,
+            1402,
+            65784
+          ],
+          "content": "",
+          "confidence": 0.7334460020065308,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            105,
+            65836,
+            648,
+            65921
+          ],
+          "content": "",
+          "confidence": 0.6058424711227417,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            78,
+            65946,
+            1409,
+            66194
+          ],
+          "content": "",
+          "confidence": 0.8784505724906921,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            81,
+            66230,
+            1302,
+            66313
+          ],
+          "content": "",
+          "confidence": 0.6801096200942993,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            105,
+            66322,
+            606,
+            66396
+          ],
+          "content": "",
+          "confidence": 0.5252650380134583,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_042.md"
+      }
+    },
+    {
+      "tile_id": 43,
+      "bbox": [
+        0,
+        66653,
+        1500,
+        68215
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_043.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_043.md",
+      "elements": [
+        {
+          "kind": "header",
+          "bbox": [
+            109,
+            66882,
+            739,
+            66960
+          ],
+          "content": "",
+          "confidence": 0.6306992173194885,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            76,
+            66998,
+            1366,
+            67251
+          ],
+          "content": "",
+          "confidence": 0.8301893472671509,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            166,
+            67280,
+            884,
+            67357
+          ],
+          "content": "",
+          "confidence": 0.5324804186820984,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            76,
+            67395,
+            1368,
+            67564
+          ],
+          "content": "",
+          "confidence": 0.6346939206123352,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            81,
+            67593,
+            745,
+            67676
+          ],
+          "content": "",
+          "confidence": 0.5519971251487732,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            79,
+            67717,
+            1382,
+            67886
+          ],
+          "content": "",
+          "confidence": 0.66131991147995,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            77,
+            67913,
+            1363,
+            68082
+          ],
+          "content": "",
+          "confidence": 0.7825044989585876,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_043.md"
+      }
+    },
+    {
+      "tile_id": 44,
+      "bbox": [
+        0,
+        68215,
+        1500,
+        69779
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_044.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_044.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            71,
+            68228,
+            1388,
+            68388
+          ],
+          "content": "",
+          "confidence": 0.7923197150230408,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            117,
+            68442,
+            799,
+            68523
+          ],
+          "content": "",
+          "confidence": 0.7191164493560791,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            79,
+            68557,
+            1407,
+            69056
+          ],
+          "content": "",
+          "confidence": 0.9467440247535706,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            99,
+            69309,
+            1126,
+            69389
+          ],
+          "content": "",
+          "confidence": 0.6278262734413147,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            76,
+            69424,
+            1408,
+            69756
+          ],
+          "content": "",
+          "confidence": 0.905135452747345,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_044.md"
+      }
+    },
+    {
+      "tile_id": 45,
+      "bbox": [
+        0,
+        69779,
+        1500,
+        71327
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_045.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_045.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            78,
+            69792,
+            1408,
+            70129
+          ],
+          "content": "",
+          "confidence": 0.8980045914649963,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            76,
+            70287,
+            1407,
+            70539
+          ],
+          "content": "",
+          "confidence": 0.8816670179367065,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            77,
+            70575,
+            1408,
+            70911
+          ],
+          "content": "",
+          "confidence": 0.8407829403877258,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            108,
+            70957,
+            693,
+            71037
+          ],
+          "content": "",
+          "confidence": 0.7433059215545654,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_045.md"
+      }
+    },
+    {
+      "tile_id": 46,
+      "bbox": [
+        0,
+        71327,
+        1500,
+        72923
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_046.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_046.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            77,
+            71522,
+            1400,
+            71771
+          ],
+          "content": "",
+          "confidence": 0.8864096999168396,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            77,
+            71807,
+            1398,
+            71975
+          ],
+          "content": "",
+          "confidence": 0.8664060831069946,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            76,
+            72011,
+            1407,
+            72177
+          ],
+          "content": "",
+          "confidence": 0.6931036710739136,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            78,
+            72340,
+            1409,
+            72674
+          ],
+          "content": "",
+          "confidence": 0.9468179941177368,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            108,
+            72724,
+            637,
+            72799
+          ],
+          "content": "",
+          "confidence": 0.7018190622329712,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_046.md"
+      }
+    },
+    {
+      "tile_id": 47,
+      "bbox": [
+        0,
+        72923,
+        1500,
+        74456
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_047.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_047.md",
+      "elements": [
+        {
+          "kind": "header",
+          "bbox": [
+            99,
+            73218,
+            746,
+            73297
+          ],
+          "content": "",
+          "confidence": 0.7029043436050415,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            77,
+            73328,
+            1409,
+            73751
+          ],
+          "content": "",
+          "confidence": 0.9453719258308411,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            79,
+            73790,
+            1407,
+            74116
+          ],
+          "content": "",
+          "confidence": 0.929003894329071,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            125,
+            74165,
+            788,
+            74253
+          ],
+          "content": "",
+          "confidence": 0.7518242001533508,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            81,
+            74286,
+            1409,
+            74444
+          ],
+          "content": "",
+          "confidence": 0.8630216121673584,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_047.md"
+      }
+    },
+    {
+      "tile_id": 48,
+      "bbox": [
+        0,
+        74456,
+        1500,
+        75983
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_048.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_048.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            74,
+            74867,
+            1407,
+            75033
+          ],
+          "content": "",
+          "confidence": 0.774817168712616,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            73,
+            75034,
+            1408,
+            75206
+          ],
+          "content": "",
+          "confidence": 0.7158094644546509,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            79,
+            75234,
+            771,
+            75316
+          ],
+          "content": "",
+          "confidence": 0.5838552713394165,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            75,
+            75463,
+            426,
+            75546
+          ],
+          "content": "",
+          "confidence": 0.5600994825363159,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            111,
+            75596,
+            576,
+            75679
+          ],
+          "content": "",
+          "confidence": 0.6310296654701233,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            79,
+            75708,
+            1407,
+            75962
+          ],
+          "content": "",
+          "confidence": 0.8994730114936829,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_048.md"
+      }
+    },
+    {
+      "tile_id": 49,
+      "bbox": [
+        0,
+        75983,
+        1500,
+        77582
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_049.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_049.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            79,
+            75995,
+            562,
+            76077
+          ],
+          "content": "",
+          "confidence": 0.5593293309211731,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            69,
+            76105,
+            1399,
+            76285
+          ],
+          "content": "",
+          "confidence": 0.7677674293518066,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            80,
+            76427,
+            1408,
+            76675
+          ],
+          "content": "",
+          "confidence": 0.8791729211807251,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            77,
+            76708,
+            1409,
+            76968
+          ],
+          "content": "",
+          "confidence": 0.888923168182373,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            111,
+            77010,
+            473,
+            77091
+          ],
+          "content": "",
+          "confidence": 0.7753332853317261,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            77,
+            77126,
+            1407,
+            77377
+          ],
+          "content": "",
+          "confidence": 0.8773522973060608,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_049.md"
+      }
+    },
+    {
+      "tile_id": 50,
+      "bbox": [
+        0,
+        77582,
+        1500,
+        79173
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_050.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_050.md",
+      "elements": [
+        {
+          "kind": "header",
+          "bbox": [
+            84,
+            77717,
+            644,
+            77804
+          ],
+          "content": "",
+          "confidence": 0.6487143039703369,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            76,
+            78068,
+            770,
+            78155
+          ],
+          "content": "",
+          "confidence": 0.7780137658119202,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            74,
+            78194,
+            1411,
+            78448
+          ],
+          "content": "",
+          "confidence": 0.9020543098449707,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            76,
+            78484,
+            1409,
+            78822
+          ],
+          "content": "",
+          "confidence": 0.9238123297691345,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_050.md"
+      }
+    },
+    {
+      "tile_id": 51,
+      "bbox": [
+        0,
+        79173,
+        1500,
+        80681
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_051.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_051.md",
+      "elements": [
+        {
+          "kind": "header",
+          "bbox": [
+            88,
+            79895,
+            465,
+            79983
+          ],
+          "content": "",
+          "confidence": 0.5877474546432495,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            79,
+            80027,
+            1410,
+            80197
+          ],
+          "content": "",
+          "confidence": 0.714169442653656,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            85,
+            80251,
+            466,
+            80334
+          ],
+          "content": "",
+          "confidence": 0.6371105313301086,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            81,
+            80376,
+            1410,
+            80546
+          ],
+          "content": "",
+          "confidence": 0.8263079524040222,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            116,
+            80579,
+            833,
+            80658
+          ],
+          "content": "",
+          "confidence": 0.6675691604614258,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_051.md"
+      }
+    },
+    {
+      "tile_id": 52,
+      "bbox": [
+        0,
+        80681,
+        1500,
+        82201
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_052.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_052.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            77,
+            80692,
+            1361,
+            80778
+          ],
+          "content": "",
+          "confidence": 0.5491600036621094,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            78,
+            80809,
+            1391,
+            80977
+          ],
+          "content": "",
+          "confidence": 0.6877846121788025,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            78,
+            81012,
+            1385,
+            81178
+          ],
+          "content": "",
+          "confidence": 0.8142784237861633,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            74,
+            81211,
+            1084,
+            81296
+          ],
+          "content": "",
+          "confidence": 0.6352867484092712,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            76,
+            81324,
+            480,
+            81406
+          ],
+          "content": "",
+          "confidence": 0.598689615726471,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            69,
+            81591,
+            1413,
+            81934
+          ],
+          "content": "",
+          "confidence": 0.9301097393035889,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_052.md"
+      }
+    },
+    {
+      "tile_id": 53,
+      "bbox": [
+        0,
+        82201,
+        1500,
+        83783
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_053.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_053.md",
+      "elements": [
+        {
+          "kind": "header",
+          "bbox": [
+            81,
+            82421,
+            952,
+            82507
+          ],
+          "content": "",
+          "confidence": 0.6590631008148193,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            166,
+            82783,
+            884,
+            82863
+          ],
+          "content": "",
+          "confidence": 0.5422891974449158,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            166,
+            82896,
+            884,
+            82981
+          ],
+          "content": "",
+          "confidence": 0.5872342586517334,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            74,
+            83125,
+            1391,
+            83303
+          ],
+          "content": "",
+          "confidence": 0.6174564361572266,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            166,
+            83331,
+            884,
+            83407
+          ],
+          "content": "",
+          "confidence": 0.6181243062019348,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            75,
+            83443,
+            1353,
+            83623
+          ],
+          "content": "",
+          "confidence": 0.7303662896156311,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            102,
+            83670,
+            472,
+            83755
+          ],
+          "content": "",
+          "confidence": 0.7111491560935974,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_053.md"
+      }
+    },
+    {
+      "tile_id": 54,
+      "bbox": [
+        0,
+        83783,
+        1500,
+        85363
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_054.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_054.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            80,
+            83796,
+            1409,
+            84133
+          ],
+          "content": "",
+          "confidence": 0.8967396020889282,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            82,
+            84189,
+            652,
+            84275
+          ],
+          "content": "",
+          "confidence": 0.6813180446624756,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            80,
+            84317,
+            1412,
+            84567
+          ],
+          "content": "",
+          "confidence": 0.8749256730079651,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            77,
+            84976,
+            1408,
+            85136
+          ],
+          "content": "",
+          "confidence": 0.5551744103431702,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            80,
+            85176,
+            1408,
+            85342
+          ],
+          "content": "",
+          "confidence": 0.7855067253112793,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_054.md"
+      }
+    },
+    {
+      "tile_id": 55,
+      "bbox": [
+        0,
+        85363,
+        1500,
+        86867
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_055.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_055.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            78,
+            85375,
+            1410,
+            85539
+          ],
+          "content": "",
+          "confidence": 0.7277956008911133,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            70,
+            85925,
+            1396,
+            86348
+          ],
+          "content": "",
+          "confidence": 0.8136433362960815,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            81,
+            86403,
+            901,
+            86489
+          ],
+          "content": "",
+          "confidence": 0.5922192335128784,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            74,
+            86532,
+            1397,
+            86790
+          ],
+          "content": "",
+          "confidence": 0.7713882327079773,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_055.md"
+      }
+    },
+    {
+      "tile_id": 56,
+      "bbox": [
+        0,
+        86867,
+        1500,
+        88415
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_056.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_056.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            72,
+            86899,
+            1376,
+            87071
+          ],
+          "content": "",
+          "confidence": 0.7728599309921265,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            80,
+            87328,
+            1033,
+            87416
+          ],
+          "content": "",
+          "confidence": 0.6173206567764282,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            115,
+            87567,
+            834,
+            87646
+          ],
+          "content": "",
+          "confidence": 0.6476370692253113,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            80,
+            87682,
+            565,
+            87761
+          ],
+          "content": "",
+          "confidence": 0.5946372747421265,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            74,
+            87801,
+            1401,
+            87970
+          ],
+          "content": "",
+          "confidence": 0.6046648621559143,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            116,
+            88113,
+            834,
+            88192
+          ],
+          "content": "",
+          "confidence": 0.5081057548522949,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            70,
+            88228,
+            1407,
+            88392
+          ],
+          "content": "",
+          "confidence": 0.6975826621055603,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_056.md"
+      }
+    },
+    {
+      "tile_id": 57,
+      "bbox": [
+        0,
+        88415,
+        1500,
+        90007
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_057.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_057.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            77,
+            88428,
+            882,
+            88515
+          ],
+          "content": "",
+          "confidence": 0.5733484029769897,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            74,
+            88544,
+            1325,
+            88629
+          ],
+          "content": "",
+          "confidence": 0.5218308568000793,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            79,
+            88897,
+            672,
+            88972
+          ],
+          "content": "",
+          "confidence": 0.6791839599609375,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            102,
+            89010,
+            473,
+            89089
+          ],
+          "content": "",
+          "confidence": 0.5179005861282349,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            83,
+            89122,
+            1065,
+            89204
+          ],
+          "content": "",
+          "confidence": 0.6441331505775452,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            76,
+            89246,
+            652,
+            89319
+          ],
+          "content": "",
+          "confidence": 0.6126586198806763,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            79,
+            89358,
+            867,
+            89438
+          ],
+          "content": "",
+          "confidence": 0.5747376084327698,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            79,
+            89479,
+            570,
+            89550
+          ],
+          "content": "",
+          "confidence": 0.6504274606704712,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            72,
+            89587,
+            1394,
+            89756
+          ],
+          "content": "",
+          "confidence": 0.75967937707901,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            166,
+            89794,
+            884,
+            89868
+          ],
+          "content": "",
+          "confidence": 0.5435249209403992,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            78,
+            89908,
+            1216,
+            89986
+          ],
+          "content": "",
+          "confidence": 0.5396618843078613,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_057.md"
+      }
+    },
+    {
+      "tile_id": 58,
+      "bbox": [
+        0,
+        90007,
+        1500,
+        91571
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_058.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_058.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            68,
+            90021,
+            1405,
+            90187
+          ],
+          "content": "",
+          "confidence": 0.6224941611289978,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            68,
+            90338,
+            1399,
+            90590
+          ],
+          "content": "",
+          "confidence": 0.7320464253425598,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            69,
+            90620,
+            1384,
+            90787
+          ],
+          "content": "",
+          "confidence": 0.6769954562187195,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            81,
+            90823,
+            877,
+            90897
+          ],
+          "content": "",
+          "confidence": 0.5921263098716736,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            80,
+            90940,
+            726,
+            91014
+          ],
+          "content": "",
+          "confidence": 0.5950614213943481,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            78,
+            91057,
+            678,
+            91130
+          ],
+          "content": "",
+          "confidence": 0.6798996925354004,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            79,
+            91173,
+            614,
+            91247
+          ],
+          "content": "",
+          "confidence": 0.5967767834663391,
+          "grid": null
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            76,
+            91284,
+            1346,
+            91453
+          ],
+          "content": "",
+          "confidence": 0.675335705280304,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_058.md"
+      }
+    },
+    {
+      "tile_id": 59,
+      "bbox": [
+        0,
+        91571,
+        1500,
+        92024
+      ],
+      "image_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_images/tile_059.png",
+      "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_059.md",
+      "elements": [
+        {
+          "kind": "text",
+          "bbox": [
+            80,
+            91686,
+            834,
+            91764
+          ],
+          "content": "",
+          "confidence": 0.5154747366905212,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            102,
+            91803,
+            473,
+            91879
+          ],
+          "content": "",
+          "confidence": 0.5500214099884033,
+          "grid": null
+        },
+        {
+          "kind": "header",
+          "bbox": [
+            82,
+            91919,
+            487,
+            91996
+          ],
+          "content": "",
+          "confidence": 0.5330060720443726,
+          "grid": null
+        }
+      ],
+      "meta": {
+        "region": "text",
+        "md_path": "/data/fsz/finixdoc-framework/test/logs/split/overlay_test/run_0002__hybrid_map_split__none__20260619_111251/chunks_md/tile_059.md"
+      }
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+# FinixDoc Framework — 空白贪心表格切分 pipeline (content-anchored merge)
+# PP-DocLayout-S 结构 + blank_greedy_map_split + table_content_anchored
+
+experiment:
+  name: blank_greedy_anchored
+  description: 表格锚点扩裁 + 空白贪心 tile 切分 + 内容锚点合并
+
+paths:
+  log_root: test/logs
+  data_root: data
+  manifest: test/sample_manifest.yaml
+
+strategies:
+  preprocess: default
+  structure: hybrid_model
+  split: blank_greedy_map_split
+  merge: table_content_anchored
+  format: gt_align
+
+tricks:
+  preprocess:
+    - crop_margin
+    - to_png
+  split:
+    - inject_table_anchors
+  merge: []
+  format:
+    - tables_to_html
+    - drop_header_footer
+
+params:
+  preprocess:
+    crop_margin_px: 8
+    deskew_max_deg: 2.0
+  structure:
+    layout_model_dir: /data/fsz/PP-DocLayout-S
+    layout_model_name: PP-DocLayout-S
+    slanet_model_dir: /data/fsz/SLANet_plus
+    slanet_model_name: SLANet_plus
+    device: cpu
+    bbox_pad_px: 12
+    layout_window_height: 4096
+    layout_window_overlap: 1024
+    layout_nms_iou: 0.5
+    layout_conf_threshold: 0.3
+    use_slanet: true
+    borderless_slanet_full: false
+    force_table_slanet: true
+    table_fallback_enabled: true
+    table_fallback_min_grid_rows: 2
+    table_fallback_min_grid_cols: 2
+    # 结构检测层参数（grid-aware v2）
+    reliable_line_ratio: 0.35
+    line_spacing_cv: 0.15
+    cv_seed_min_ratio: 0.3
+    cv_completion_big_gap_factor: 3.0
+    ppocr_det_model: PP-OCRv5_mobile_det
+    ppocr_det_device: cpu
+    ppocr_det_enabled: true
+    ppocr_slide_window: 4096
+    ppocr_slide_overlap: 1024
+    ppocr_row_cluster_tol_ratio: 0.5
+    ppocr_col_cluster_tol_ratio: 2.0
+    projection_min_gap: 8
+    projection_thresh_ratio: 0.10
+    uniform_fallback_min_cells: 2
+  split:
+    max_tile_w: 1500
+    max_tile_h: 1200
+    tile_h: 1200
+    table_cell_budget: 120
+    snap_radius: 400
+    min_segment: 800
+    min_whitespace_gap: 24
+    # 切分层 anchor 上下文扩展参数（inject_table_anchors v2）
+    context_include_header: true
+    context_include_label: true
+    context_max_header_rows: 2
+    context_max_label_cols: 1
+    axis_uniform_warn_threshold: 0.5
+  merge:
+    label_col_idx: 0
+    header_row_count: 2
+    # 合并层参数（grid-aware v2）
+    use_tile_grid_range: true
+    overlap_strip_use_data_bbox: true
+  format: {}
+
+vlm:
+  enabled: true
+  url: https://finixdocapi.alipay.com/api/finix_doc/call_with_file
+  user_id: finixB2002
+  api_key: F935A5503983FB19F26FA3F00A94EBF9
+  max_workers: 8
+
+metrics:
+  compute_ned: true
+  compute_teds: true
+
+run:
+  stage: split
+  save_overlay: true
+  save_element_overlay: true
+  copy_inputs: true

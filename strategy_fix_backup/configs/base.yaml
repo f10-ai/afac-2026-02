@@ -1,0 +1,67 @@
+# FinixDoc Framework 基础配置
+# 用于 ablation 实验：修改 strategies / tricks / params 即可切换组合
+
+experiment:
+  name: baseline_hybrid_density
+  description: hybrid_cv 结构 + density_adaptive 切分 + sequential 合并
+
+paths:
+  log_root: test/logs
+  data_root: data
+  manifest: test/sample_manifest.yaml
+
+strategies:
+  preprocess: default
+  structure: hybrid_cv
+  split: vertical_strip_2600_snap
+  merge: sequential
+  format: gt_align
+
+tricks:
+  preprocess:
+    - crop_margin
+    - to_png
+  structure: []
+  split: []
+  merge: []
+  format:
+    - drop_header_footer
+
+params:
+  preprocess:
+    crop_margin_px: 8
+    deskew_max_deg: 2.0
+  structure:
+    min_area: 100
+    # hybrid_model 策略示例（strategies.structure: hybrid_model）:
+    # layout_model_dir: /data/fsz/PP-DocLayout-S
+    # slanet_model_dir: /data/fsz/SLANet_plus
+    # bbox_pad_px: 12
+  split:
+    max_tile_w: 1200
+    max_tile_h: 1600
+    min_whitespace_gap: 24
+    # hybrid_map_split 策略示例（strategies.split: hybrid_map_split）:
+    # snap_radius: 200
+    # table_cell_budget: 48
+    # 完整示例见 strategy/configs/hybrid_map.yaml
+  merge: {}
+  format: {}
+
+vlm:
+  enabled: true
+  url: https://finixdocapi.alipay.com/api/finix_doc/call_with_file
+  user_id: finixB2002
+  api_key: F935A5503983FB19F26FA3F00A94EBF9
+  max_workers: 10
+  # 无 prompt：API 仅接收 userId / apiKey / fileName / file
+
+metrics:
+  compute_ned: true
+  compute_teds: true
+
+run:
+  stage: all  # all | split | merge | format
+  save_overlay: true
+  save_element_overlay: true  # 仅 structure 使用模型时生效
+  copy_inputs: true

@@ -1,0 +1,14 @@
+{
+  "num_tiles": 36,
+  "canvas_w": 1500,
+  "canvas_h": 92024,
+  "coverage_ratio": 1.0,
+  "avg_tile_area": 3834333.3333333335,
+  "min_tile_h": 984,
+  "max_tile_h": 2688,
+  "avg_tile_h": 2556.222222222222,
+  "min_tile_w": 1500,
+  "max_tile_w": 1500,
+  "num_table_tiles": 36,
+  "strategy": "vertical_strip_2600_snap"
+}

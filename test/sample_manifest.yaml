@@ -1,0 +1,58 @@
+# FinixDoc 样本清单模板
+# 填写 image / gt 路径后供 strategy/run.py --samples 批量运行
+
+version: "1.0"
+description: |
+  样本选择标准：
+  - huge_long: 纵向长文档，页高 > 3000px，含多段正文
+  - huge_table: 宽表格或多表混排，表格区域 > 40% 面积
+  每类 3-5 个样本，共 6-10 个 slot
+
+samples:
+  - id: huge_long_01
+    category: huge_long
+    image: ""  # e.g. data/huge_long/images/doc01.png
+    gt: ""     # e.g. data/huge_long/mds/doc01.md
+    notes: "纵向超长单栏文档"
+
+  - id: huge_long_02
+    category: huge_long
+    image: ""
+    gt: ""
+    notes: "纵向超长含页眉页脚"
+
+  - id: huge_long_03
+    category: huge_long
+    image: ""
+    gt: ""
+    notes: "纵向超长含插图"
+
+  - id: huge_table_01
+    category: huge_table
+    image: ""
+    gt: ""
+    notes: "宽表横向溢出"
+
+  - id: huge_table_02
+    category: huge_table
+    image: ""
+    gt: ""
+    notes: "多表纵向堆叠"
+
+  - id: huge_table_03
+    category: huge_table
+    image: ""
+    gt: ""
+    notes: "表格+正文混排"
+
+  - id: huge_long_04
+    category: huge_long
+    image: ""
+    gt: ""
+    notes: "备用 slot"
+
+  - id: huge_table_04
+    category: huge_table
+    image: ""
+    gt: ""
+    notes: "备用 slot"
